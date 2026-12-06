@@ -46,10 +46,6 @@ uv sync
 uv run jupyter notebook
 ```
 
-## Données
-
-Les données sont incluses dans le dépôt. Elles correspondent au dataset utilisé par les auteurs dans la partie 7.2 de l'article (Oak powdery mildew pathobiome)
-
 ## Auteur
 
 - Justine LESECQ
