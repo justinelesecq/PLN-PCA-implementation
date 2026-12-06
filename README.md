@@ -1,7 +1,21 @@
-# Projet d'Apprentissage Non Supervisé - Inférence variationnelle pour l'ACP probabiliste de Poisson, Chiquet et al.
-Ce dépôt contient une reproduction des résultats de l'article de Chiquet et al., ainsi que ma propre implémentation du modèle d'interet. 
+# Inférence variationnelle pour l'ACP probabiliste de Poisson (Chiquet et al.)
+
+Ce dépôt contient une reproduction des résultats de l'article de Chiquet et al., ainsi que ma propre implémentation du modèle d'intéret (PLN-PCA).
 
 Projet réalisé dans le cadre du Master 2 MIA, module « Apprentissage Non Supervisé ».
+
+## Référence
+
+Chiquet, J., Mariadassou, M., Robin, S. *Variational inference for probabilistic poisson
+PCA*, 2018. 
+
+## Contenu du dépôt
+
+- `pln_verif.ipynb` : reproduction des résultats de l'article avec le package `pyPLNmodels`
+- `implementation_perso.ipynb` : ma propre implémentation du modèle
+- `src/pln_test/` : initialisation du projet
+- `counts.tsv`, `offsets.tsv`, `metadata.tsv` : données (Oak powdery mildew pathobiome, partie 7.2 de l'article)
+- `pyproject.toml`, `uv.lock`, `.python-version` : environnement Python
 
 ## Installation
 
@@ -30,12 +44,6 @@ uv sync
 
 ```bash
 uv run jupyter notebook
-```
-
-Par exemple, pour exécuter un script Python :
-
-```bash
-uv run python implementation_perso.py
 ```
 
 ## Données
