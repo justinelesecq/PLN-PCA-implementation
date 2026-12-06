@@ -6,7 +6,7 @@ Projet réalisé dans le cadre du Master 2 MIA, module « Apprentissage Non Supe
 
 ## Référence
 
-Chiquet, J., Mariadassou, M., Robin, S. *Variational inference for probabilistic poisson
+Chiquet J., Mariadassou M., Robin S. *Variational inference for probabilistic poisson
 PCA*, 2018. 
 
 ## Contenu du dépôt
